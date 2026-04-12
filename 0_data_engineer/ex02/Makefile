@@ -1,7 +1,7 @@
 
 run :
-	mkdir -p $${HOME}/data/sql
-	docker compose -f ./docker-compose.yml up --build
+	mkdir -p $${HOME}/data/ex02/sql
+	docker compose up --build
 
 build :	
 	docker compose build
@@ -16,5 +16,5 @@ stopv :
 	docker-compose down -v
 
 clean :
-	rm -rf $${HOME}/data/sql
+	rm -rf $${HOME}/data/ex02/sql
 	docker system prune -f -a
